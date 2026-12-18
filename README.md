@@ -1,8 +1,8 @@
 # I Refuse to Train My Replacement
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-The%20Cat's%20One--Line%20Resignation%20Letter-blue)](https://make.fun/competitions/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
-[![GitHub repo](https://img.shields.io/badge/GitHub-miuoas47--gif%2Fcat--resign--314d3b28--v2--20261218-black?logo=github)](https://github.com/miuoas47-gif/cat-resign-314d3b28-v2-20261218)
-[![License: MIT](https://img.shields.io/github/license/miuoas47-gif/cat-resign-314d3b28-v2-20261218)](https://github.com/miuoas47-gif/cat-resign-314d3b28-v2-20261218/blob/main/LICENSE)
+[![make.fun · u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/miuoas47-gif/cat-resign-314d3b28-v2-20261218/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/miuoas47-gif/cat-resign-314d3b28-v2-20261218/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
 An entry for the make.fun competition
 [The Cat's One-Line Resignation Letter](https://make.fun/competitions/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
